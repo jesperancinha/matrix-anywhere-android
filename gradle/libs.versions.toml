@@ -8,7 +8,7 @@ coreKtx = "1.17.0"
 activityCompose = "1.12.2"
 navigationCompose = "2.10.2"
 lifecycle = "2.10.0"
-materialComponents = "1.13.0"
+materialComponents = "1.14.0"
 multidex = "1.0.3"
 
 # ... existing code ...
