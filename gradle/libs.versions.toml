@@ -3,7 +3,7 @@ agp = "9.5.3"
 kotlin = "2.4.0"
 omniPlugin = "0.4.5"
 
-composeBom = "2025.12.01"
+composeBom = "2026.12.00"
 coreKtx = "1.17.0"
 activityCompose = "1.12.2"
 navigationCompose = "2.10.2"
