@@ -4,7 +4,7 @@ kotlin = "2.4.0"
 omniPlugin = "0.4.5"
 
 composeBom = "2026.12.00"
-coreKtx = "1.17.0"
+coreKtx = "1.20.0"
 activityCompose = "1.12.2"
 navigationCompose = "2.10.2"
 lifecycle = "2.10.0"
