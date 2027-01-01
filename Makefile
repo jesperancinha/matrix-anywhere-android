@@ -1,5 +1,5 @@
 SHELL := /bin/bash
-GRADLE_VERSION ?= 9.3.1
+GRADLE_VERSION ?= 9.9.4
 
 b: buildw
 wrapper:
