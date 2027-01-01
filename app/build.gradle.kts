@@ -55,7 +55,6 @@ dependencies {
 
     implementation(libs.androidx.navigation.compose)
     implementation(libs.google.material)
-    implementation(libs.support.multidex)
 
     testImplementation(libs.junit4)
     testImplementation(libs.kotest.assertions.core.jvm)
