@@ -1,15 +1,14 @@
 [versions]
-agp = "8.13.2"
-kotlin = "2.2.21"
+agp = "9.1.1"
+kotlin = "2.4.0"
 omniPlugin = "0.4.5"
 
 composeBom = "2026.12.00"
 coreKtx = "1.17.0"
 activityCompose = "1.12.2"
-navigationCompose = "2.9.6"
+navigationCompose = "2.10.2"
 lifecycle = "2.10.0"
 materialComponents = "1.14.0"
-multidex = "1.0.3"
 
 # ... existing code ...
 junit4 = "4.13.2"
@@ -31,7 +30,6 @@ compose-material3 = { module = "androidx.compose.material3:material3" }
 androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
 
 google-material = { module = "com.google.android.material:material", version.ref = "materialComponents" }
-support-multidex = { module = "com.android.support:multidex", version.ref = "multidex" }
 
 junit4 = { module = "junit:junit", version.ref = "junit4" }
 kotest-assertions-core-jvm = { module = "io.kotest:kotest-assertions-core-jvm", version.ref = "kotest" }
@@ -45,7 +43,6 @@ compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 omni = { id = "org.jesperancinha.plugins.omni", version.ref = "omniPlugin" }
 jacoco = { id = "jacoco" } # uses Gradle-provided version

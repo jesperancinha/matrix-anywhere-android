@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
     alias(libs.plugins.omni)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.jacoco)
@@ -8,7 +7,7 @@ plugins {
 
 android {
     namespace = "nl.joaofilipesabinoesperancinha.matrixanywhere"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "nl.joaofilipesabinoesperancinha.matrixanywhere"
@@ -25,14 +24,8 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
     buildFeatures {
         compose = true
-    }
-    composeOptions {
-        kotlinCompilerExtensionVersion = "1.5.15"
     }
     packaging {
         resources {
@@ -42,6 +35,12 @@ android {
 
     lint {
         baseline = file("lint-baseline.xml")
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11
     }
 }
 
@@ -56,7 +55,6 @@ dependencies {
 
     implementation(libs.androidx.navigation.compose)
     implementation(libs.google.material)
-    implementation(libs.support.multidex)
 
     testImplementation(libs.junit4)
     testImplementation(libs.kotest.assertions.core.jvm)
