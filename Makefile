@@ -1,5 +1,5 @@
 SHELL := /bin/bash
-GRADLE_VERSION ?= 9.2.1
+GRADLE_VERSION ?= 9.3.1
 
 b: buildw
 wrapper:
@@ -29,7 +29,7 @@ coverage:
 	./gradlew clean build test jacocoTestReport
 	./gradlew -i
 dependencies:
-	./gradlew androidDependencies
+	./gradlew :app:dependencies
 lint:
 	./gradlew lint test
 local-pipeline: dependencies lint b
